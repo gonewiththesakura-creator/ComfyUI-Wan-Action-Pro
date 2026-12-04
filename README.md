@@ -18,7 +18,10 @@
 2. 如缺失依赖，将 `修复依赖环境.bat` 复制到 ComfyUI 根目录（与 `python\`、`ComfyUI\` 同级）双击运行并重启 ComfyUI。
 3. 可搭配 [lumen-comic-studio](https://github.com/gonewiththesakura-creator/lumen-comic-studio) 先完成多视角角色定妆，再导入本工作流进行动作迁移。
 
-## 一键整合包与 12G 显存实战指南
+## 一键整合包与免费在线体检工具
 
-如果你希望省去手动配置与踩坑，获取 **Lumen Comic Studio（5,300 资产库）+ Wan 2.2 修复版工作流合集 + 《12G 显存调优与云端运行指南》** 打包版：
-- 👉 爱发电直达：[AI漫剧人物设定+ComfyUI Wan 2.2动作迁移实战整合包（¥39）](https://afdian.com/item/20a7e1dcef0011f1950f525400c8052f)
+> 🌐 **免费在线 ComfyUI 工作流体检器（纯浏览器本地分析，不上传文件）**：https://gonewiththesakura-creator.github.io/comfyui-doctor/ — 拖入你的 `.json` 秒查 Wan 2.2 `4k+1` 帧数错位、VHS FPS 同步与 12G 显存 OOM 隐患。
+
+如果你希望省去手动配置与踩坑：
+- 👉 **全套打包带走（¥39）**：[AI漫剧人物设定+ComfyUI Wan 2.2动作迁移实战整合包](https://afdian.com/item/20a7e1dcef0011f1950f525400c8052f)（Lumen 5,300 资产库 + Wan 2.2 12G 修复版工作流合集 + 调优指南）
+- 👉 **工作流体检与一键降显存脚本（¥9.90 起）**：[ComfyUI-Doctor 12G显存排坑清单与懒人修复包](https://afdian.com/item/5099d848ef1c11f1931d525400c8052f) · [爱发电主页](https://afdian.com/a/AIwenXZ)
